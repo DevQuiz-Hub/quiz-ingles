@@ -1,0 +1,914 @@
+{
+  "settings": {
+    "show_explanation": true,
+    "shuffle_questions": true,
+    "shuffle_options": true,
+    "show_progress": true
+  },
+  "questions": [
+
+  {
+    "id": "optingles_u1_2_q1",
+    "type": "single_choice",
+    "question": "America ______________ by Christopher Colombus in 1492.",
+    "options": [
+      "was discover",
+      "was discovered",
+      "discover"
+    ],
+    "correct_answer": "was discovered",
+    "explanation": "Voz pasiva en pasado simple (Past Simple Passive: was/were + participio pasado), ya que América recibe la acción en un momento acabado del pasado (in 1492). El participio de discover es discovered.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 1,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q2",
+    "type": "single_choice",
+    "question": "If she ________ us, we __________ her.",
+    "options": [
+      "had asked  /  would have helped",
+      "asked /  will help",
+      "asked  /  could have helped"
+    ],
+    "correct_answer": "had asked  /  would have helped",
+    "explanation": "Tercer condicional (Third Conditional: If + Past Perfect, would have + participio pasado), usado para expresar una situación hipotética o contrafactual en el pasado. La combinación gramaticalmente coherente es had asked / would have helped.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 2,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q3",
+    "type": "single_choice",
+    "question": "Please, ___________ me immediately if the baby ___________.",
+    "options": [
+      "call  /  will cry",
+      "call  /  cries",
+      "calls  /  is crying"
+    ],
+    "correct_answer": "call  /  cries",
+    "explanation": "Combina una oración imperativa en la cláusula principal (call) con el Present Simple en la subordinada condicional (cries, tercera persona del singular de cry con cambio de -y a -ies).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 3,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q4",
+    "type": "single_choice",
+    "question": "If the kid's parents ________ to contact you, I ____________ yoiu prepare the interview.",
+    "options": [
+      "wanted / would have helped",
+      "want / will help",
+      "wants / can help"
+    ],
+    "correct_answer": "want / will help",
+    "explanation": "Primer condicional (First Conditional: If + Present Simple, will + infinitivo) para una situación posible y futura. Al ser the kid's parents plural, lleva want (sin -s), y la principal toma will help.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 4,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q5",
+    "type": "single_choice",
+    "question": "If they ____________ on time, we _____________  before 5.",
+    "options": [
+      "arrive  /  will can finish",
+      "arrived /  can finish",
+      "arrive  /  will be able to finish"
+    ],
+    "correct_answer": "arrive  /  will be able to finish",
+    "explanation": "Primer condicional (If + Present Simple, will + infinitivo). Como el modal can carece de forma de futuro tras will, se emplea la perífrasis will be able to finish en lugar de will can finish.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 5,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q6",
+    "type": "single_choice",
+    "question": "if you ____________ so hard, you __________ your exams.",
+    "options": [
+      "didn't study  /  would have passed",
+      "hadn't studied  /  wouldn't have passed",
+      "wouldn't have studied  /  hadn't passed"
+    ],
+    "correct_answer": "hadn't studied  /  wouldn't have passed",
+    "explanation": "Tercer condicional (If + Past Perfect, would have + participio pasado) para situaciones hipotéticas en el pasado. La forma negativa correcta es hadn't studied en la cláusula if y wouldn't have passed en la principal.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 6,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q7",
+    "type": "single_choice",
+    "question": "How could people ____________ before Internet ______________?",
+    "options": [
+      "communicate  /  was invented",
+      "be communicate / invented",
+      "was communicated / was invented"
+    ],
+    "correct_answer": "communicate  /  was invented",
+    "explanation": "Tras el verbo modal could va el infinitivo sin to en voz activa (communicate), mientras que la segunda cláusula requiere voz pasiva en pasado simple (was invented) porque Internet fue inventado.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 7,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q8",
+    "type": "single_choice",
+    "question": "I ____________ some good news when I arrived at school.",
+    "options": [
+      "give",
+      "were given",
+      "was given"
+    ],
+    "correct_answer": "was given",
+    "explanation": "Voz pasiva en pasado simple (was given), porque el sujeto singular I recibe la acción de recibir buenas noticias al llegar al colegio en el pasado.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 8,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q9",
+    "type": "single_choice",
+    "question": "I _________ very happy if I __________ as an Early Childhood Educator",
+    "options": [
+      "was  /  would work",
+      "would be  /  worked",
+      "'d be  /  work"
+    ],
+    "correct_answer": "would be  /  worked",
+    "explanation": "Segundo condicional (Second Conditional: would + infinitivo en la oración principal e If + Past Simple en la condicional) para expresar una situación hipotética o imaginaria en el presente o futuro.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 9,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q10",
+    "type": "single_choice",
+    "question": "I ______________ something if I _____________ you",
+    "options": [
+      "would have said  /  had seen",
+      "would said  /  had saw",
+      "had said  /  saw"
+    ],
+    "correct_answer": "would have said  /  had seen",
+    "explanation": "Tercer condicional (would have + participio pasado e If + Past Perfect) para una acción hipotética no realizada en el pasado, usando los participios irregulares correctos said y seen.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 10,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q11",
+    "type": "single_choice",
+    "question": "I ______________ you if I ___________you will keep the secret.",
+    "options": [
+      "wouldn't tell /  didn't know",
+      "would told  / couldn't know",
+      "didn't tell  /  won't know"
+    ],
+    "correct_answer": "wouldn't tell /  didn't know",
+    "explanation": "Segundo condicional (would + infinitivo e If + Past Simple: wouldn't tell / didn't know) para expresar una situación hipotética en el presente.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 11,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q12",
+    "type": "single_choice",
+    "question": "She suddenly realized that she was __________ a terrible mistake.",
+    "options": [
+      "taking",
+      "doing",
+      "making"
+    ],
+    "correct_answer": "making",
+    "explanation": "En inglés, la colocación léxica correcta con mistake es el verbo make (to make a mistake), aquí en forma continua making tras was.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 12,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q13",
+    "type": "single_choice",
+    "question": "I was glad that that Alex was_____________to get along with her.",
+    "options": [
+      "doing an effort",
+      "doing an efford",
+      "making an effort"
+    ],
+    "correct_answer": "making an effort",
+    "explanation": "La colocación idiomática en inglés es make an effort (hacer un esfuerzo), empleada aquí en pasado continuo (was making an effort).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 13,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q14",
+    "type": "single_choice",
+    "question": "When I was younger, we used to ____________ plans together with my cousins.",
+    "options": [
+      "made",
+      "do",
+      "make"
+    ],
+    "correct_answer": "make",
+    "explanation": "La colocación correcta con plans es make plans (hacer planes), en infinitivo sin to (make) tras la perífrasis de hábito pasado used to.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 14,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q15",
+    "type": "single_choice",
+    "question": "Milk ______________ in the fridge.",
+    "options": [
+      "must keep",
+      "must be keeped",
+      "must be kept"
+    ],
+    "correct_answer": "must be kept",
+    "explanation": "Voz pasiva con verbo modal (modal + be + participio pasado). El participio irregular de keep es kept, por lo que la forma correcta es must be kept.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 15,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q16",
+    "type": "single_choice",
+    "question": "The music _________________ when the kid fell over.",
+    "options": [
+      "was being played",
+      "was playing",
+      "played"
+    ],
+    "correct_answer": "was being played",
+    "explanation": "Pasado continuo en voz pasiva (Past Continuous Passive: was being + participio pasado), utilizado para una acción en desarrollo en el pasado (la música estaba siendo reproducida) interrumpida por una acción puntual (fell over).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 16,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q17",
+    "type": "single_choice",
+    "question": "The British word for \"diaper\" is _________.",
+    "options": [
+      "nappy",
+      "puppy",
+      "lolly"
+    ],
+    "correct_answer": "nappy",
+    "explanation": "En inglés británico (British English), el término equivalente al estadounidense diaper (pañal de bebé) es nappy.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 17,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q18",
+    "type": "single_choice",
+    "question": "If you agree with me, _________    your head.",
+    "options": [
+      "push",
+      "pull",
+      "nod"
+    ],
+    "correct_answer": "nod",
+    "explanation": "Nod (nod your head) significa asentir moviendo la cabeza de arriba abajo para indicar acuerdo.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 18,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q19",
+    "type": "single_choice",
+    "question": "The American word for \"dummy\" is ____________.",
+    "options": [
+      "pacifier",
+      "pacifist",
+      "pacific"
+    ],
+    "correct_answer": "pacifier",
+    "explanation": "En inglés americano (American English), el chupete de bebé se denomina pacifier, mientras que en inglés británico se llama dummy.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 19,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q20",
+    "type": "single_choice",
+    "question": "Pete _____________ to school if he _________ a bike.",
+    "options": [
+      "will cycle  /  have",
+      "would have cycled /  had",
+      "would cycle  /had"
+    ],
+    "correct_answer": "would cycle  /had",
+    "explanation": "Segundo condicional (would + infinitivo + If + Past Simple) para expresar una situación hipotética en el presente: would cycle / had.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 20,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q21",
+    "type": "single_choice",
+    "question": "It is cold outside. Put your coat ________.",
+    "options": [
+      "out",
+      "on",
+      "off"
+    ],
+    "correct_answer": "on",
+    "explanation": "El phrasal verb put on significa ponerse una prenda de vestir o abrigo.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 21,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q22",
+    "type": "single_choice",
+    "question": "In Britain, we don't say \"stand in line\", we say ___________ up.",
+    "options": [
+      "vest",
+      "queue",
+      "check"
+    ],
+    "correct_answer": "queue",
+    "explanation": "En inglés británico se utiliza el verbo queue up para referirse a hacer cola o ponerse en fila, equivalente al estadounidense stand in line.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 22,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q23",
+    "type": "single_choice",
+    "question": "A) Are you feeling __________ ?\nB) Oh, yes! It's always ________ to spend time in nature.",
+    "options": [
+      "relaxed  /relaxed",
+      "relaxing / relaxed",
+      "relaxed / relaxing"
+    ],
+    "correct_answer": "relaxed / relaxing",
+    "explanation": "Los adjetivos terminados en -ed (relaxed) describen cómo se siente una persona, mientras que los terminados en -ing (relaxing) describen la cualidad de una cosa o actividad que produce esa sensación.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 23,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q24",
+    "type": "single_choice",
+    "question": "When I listen to cheerful music, I can´t help ____________________.",
+    "options": [
+      "snapping my fingers",
+      "tapping my ears",
+      "pulling my leg"
+    ],
+    "correct_answer": "snapping my fingers",
+    "explanation": "Tras la expresión can't help va el verbo en forma -ing; snap one's fingers significa chasquear los dedos al ritmo de la música.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 24,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q25",
+    "type": "single_choice",
+    "question": "The bike ______________ right now.",
+    "options": [
+      "is being repaired",
+      "is repairing",
+      "is repaired"
+    ],
+    "correct_answer": "is being repaired",
+    "explanation": "Presente continuo en voz pasiva (Present Continuous Passive: is being + participio pasado), requerido por el marcador temporal right now para una acción que está ocurriendo en este mismo momento sobre el sujeto paciente the bike.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 25,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q26",
+    "type": "single_choice",
+    "question": "The results of the exam _________________ by next Thursday.",
+    "options": [
+      "may be given",
+      "are gave",
+      "are given"
+    ],
+    "correct_answer": "may be given",
+    "explanation": "Voz pasiva con verbo modal de posibilidad (may + be + participio pasado: may be given) para expresar que los resultados del examen podrían entregarse o publicarse para el próximo jueves.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 26,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q27",
+    "type": "single_choice",
+    "question": "The thief ____________  the following day_____ the police.",
+    "options": [
+      "arrested / by",
+      "was arrested / by",
+      "has been arrested  / for"
+    ],
+    "correct_answer": "was arrested / by",
+    "explanation": "Voz pasiva en pasado simple (was arrested) para una acción pasada recibida por el sujeto paciente (the thief), introduciendo el complemento agente mediante la preposición by (by the police).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 27,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q28",
+    "type": "single_choice",
+    "question": "________________, if you are ready!",
+    "options": [
+      "Thumbs up!",
+      "Thumbs down!",
+      "Thumbs over!"
+    ],
+    "correct_answer": "Thumbs up!",
+    "explanation": "Thumbs up! (¡Pulgares arriba!) es la expresión utilizada en inglés para indicar aprobación, conformidad o que se está listo.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 28,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q29",
+    "type": "single_choice",
+    "question": "Unless you ___________, I ___________ the expedition.",
+    "options": [
+      "don't come  /  don't join",
+      "will come / won't join",
+      "come / 'll not join"
+    ],
+    "correct_answer": "come / 'll not join",
+    "explanation": "Unless significa 'a menos que' (if... not), por lo que ya incluye sentido negativo y exige el verbo en afirmativa en Present Simple (come), acompañado de futuro con will en la cláusula principal ('ll not join).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 29,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q30",
+    "type": "single_choice",
+    "question": "We __________ if we ____________ for that post at the school.",
+    "options": [
+      "could have met  / applied",
+      "wouldn't have met  /  hadn't applied",
+      "would have meet / haven´t applied"
+    ],
+    "correct_answer": "wouldn't have met  /  hadn't applied",
+    "explanation": "Tercer condicional (wouldn't have + participio pasado e If + Past Perfect) para expresar una hipótesis contrafactual en el pasado: wouldn't have met / hadn't applied.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 30,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q31",
+    "type": "single_choice",
+    "question": "What ______________ if one of your students __________ a high fever?",
+    "options": [
+      "did you do  /  will have",
+      "you will do /   has",
+      "would you do  /  had"
+    ],
+    "correct_answer": "would you do  /  had",
+    "explanation": "Pregunta en segundo condicional (would + sujeto + infinitivo + if + Past Simple) sobre una situación hipotética presente o futura: would you do / had.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 31,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+
+  {
+    "id": "optingles_u1_2_q32",
+    "type": "single_choice",
+    "question": "Every year, a prize ___________ to the best student in the school.",
+    "options": [
+      "is given",
+      "gives",
+      "was gave"
+    ],
+    "correct_answer": "is given",
+    "explanation": "El marcador Every year indica una acción habitual en presente y el sujeto a prize recibe la acción de otorgarse, por lo que corresponde la voz pasiva en presente simple (Present Simple Passive: am/is/are + participio pasado, aquí is given).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 32,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q33",
+    "type": "single_choice",
+    "question": "The books ______________ after the Christmas break.",
+    "options": [
+      "must returned",
+      "can't be returned",
+      "can return"
+    ],
+    "correct_answer": "can't be returned",
+    "explanation": "Voz pasiva con verbo modal (modal + be + participio pasado), ya que the books son devueltos. La única opción gramaticalmente correcta en pasiva es can't be returned.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 33,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q34",
+    "type": "single_choice",
+    "question": "He's such a monotonous ___________ speaker. I was terribly ___________.",
+    "options": [
+      "boring / bored",
+      "born /bored",
+      "bored / boring"
+    ],
+    "correct_answer": "boring / bored",
+    "explanation": "Los adjetivos en -ing (boring) describen la cualidad de quien provoca el efecto (speaker), mientras que los adjetivos en -ed (bored) expresan cómo se siente la persona que experimenta la emoción (I was terribly bored).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 34,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q35",
+    "type": "single_choice",
+    "question": "Breakfast __________ from 7 to 10 am.",
+    "options": [
+      "being served",
+      "is serving",
+      "was served"
+    ],
+    "correct_answer": "was served",
+    "explanation": "Breakfast recibe la acción de ser servido en un horario establecido en pasado, por lo que corresponde la voz pasiva en pasado simple (was served).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 35,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q36",
+    "type": "single_choice",
+    "question": "The new building ______________ next month.",
+    "options": [
+      "was be opened",
+      "will be opened",
+      "will be open"
+    ],
+    "correct_answer": "will be opened",
+    "explanation": "Con el marcador temporal futuro next month y un sujeto paciente (the new building), se emplea la voz pasiva de futuro con will (will be + participio pasado: will be opened).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 36,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q37",
+    "type": "single_choice",
+    "question": "Come on, children. Follow the music and _____ your hands!",
+    "options": [
+      "kick",
+      "catch",
+      "clap"
+    ],
+    "correct_answer": "clap",
+    "explanation": "En el contexto de música, baile e instrucciones en el aula, clap your hands significa dar palmadas siguiendo el ritmo.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 37,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q38",
+    "type": "single_choice",
+    "question": "The class ________________ yet.",
+    "options": [
+      "hasn't been cleaned",
+      "has been cleaned",
+      "will be cleaned"
+    ],
+    "correct_answer": "hasn't been cleaned",
+    "explanation": "El adverbio yet al final de una oración negativa se asocia al Present Perfect, y como the class recibe la acción de limpiarse, se utiliza el Present Perfect Passive en negativo (hasn't been cleaned).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 38,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q39",
+    "type": "single_choice",
+    "question": "The American word for \"wardrobe\" is _____________.",
+    "options": [
+      "tap",
+      "faucet",
+      "closet"
+    ],
+    "correct_answer": "closet",
+    "explanation": "En inglés americano (American English), el armario ropero o empotrado (wardrobe en inglés británico) se denomina closet.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 39,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q40",
+    "type": "single_choice",
+    "question": "a) Excuse me, I am ___________ about your instructions. \n\nb) Sorry, maybe they were _________. I didn't mean it.",
+    "options": [
+      "confuses / confussing",
+      "confusing /confused",
+      "confused / confusing"
+    ],
+    "correct_answer": "confused / confusing",
+    "explanation": "La persona que no entiende o se siente desorientada está confused (adjetivo en -ed), mientras que las instrucciones que provocan esa confusión son confusing (adjetivo en -ing).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 40,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q41",
+    "type": "single_choice",
+    "question": "I felt  _______ to see my marks at the end of every term. They are usually very _______ marks.",
+    "options": [
+      "depressing /depressed",
+      "depresses / depressing",
+      "depressed / depressing"
+    ],
+    "correct_answer": "depressed / depressing",
+    "explanation": "El hablante expresa su propio estado de ánimo mediante el adjetivo en -ed (depressed) y califica las notas (marks) como causantes de ese desánimo mediante el adjetivo en -ing (depressing).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 41,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q42",
+    "type": "single_choice",
+    "question": "If you want to improve your English, It is necessary to____________ every day.",
+    "options": [
+      "do homework",
+      "do homeworks",
+      "make homework"
+    ],
+    "correct_answer": "do homework",
+    "explanation": "La colocación léxica correcta en inglés es do homework (hacer los deberes), y homework es un sustantivo incontable, por lo que no admite plural.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 42,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q43",
+    "type": "single_choice",
+    "question": "Be sure _________ research and find out enough information for your project.",
+    "options": [
+      "to do",
+      "to make",
+      "doing"
+    ],
+    "correct_answer": "to do",
+    "explanation": "En inglés se utiliza la colocación do research (investigar / hacer una investigación), y tras be sure en este contexto se emplea el infinitivo con to (to do).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 43,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q44",
+    "type": "single_choice",
+    "question": "I''ve been _________ sport since I was very young.",
+    "options": [
+      "to make",
+      "doing",
+      "making"
+    ],
+    "correct_answer": "doing",
+    "explanation": "Con sport en general se utiliza el verbo do (do sport), aquí en forma de participio presente doing dentro del Present Perfect Continuous ('ve been doing).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 44,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q45",
+    "type": "single_choice",
+    "question": "The British word for \"yard\" is ____________.",
+    "options": [
+      "garden",
+      "cab",
+      "truck"
+    ],
+    "correct_answer": "garden",
+    "explanation": "En inglés británico (British English), el patio o terreno ajardinado junto a una casa que en inglés americano suele llamarse yard se denomina garden.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 45,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q46",
+    "type": "single_choice",
+    "question": "If I ___________ enough money, I __________ my own business.",
+    "options": [
+      "will have  /  would ran",
+      "have  /  'd run",
+      "had  /  would run"
+    ],
+    "correct_answer": "had  /  would run",
+    "explanation": "Segundo condicional (Second Conditional: If + Past Simple, would + infinitivo) para expresar una situación hipotética en el presente: had en la cláusula condicional y would run en la principal.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 46,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q47",
+    "type": "single_choice",
+    "question": "Homework ____________ by tomorrow.",
+    "options": [
+      "should be finished",
+      "must finished",
+      "must finish"
+    ],
+    "correct_answer": "should be finished",
+    "explanation": "Homework recibe la acción de terminarse, por lo que se requiere voz pasiva con verbo modal (modal + be + participio pasado: should be finished).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 47,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  },
+  {
+    "id": "optingles_u1_2_q48",
+    "type": "single_choice",
+    "question": "Many houses __________________ by the fire when the fire brigade arrived.",
+    "options": [
+      "have destroyed",
+      "have been destroyed",
+      "had been destroyed"
+    ],
+    "correct_answer": "had been destroyed",
+    "explanation": "Indica una acción pasiva completada antes de otro momento del pasado (when the fire brigade arrived), lo que exige el Past Perfect Passive (had been + participio pasado: had been destroyed).",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 48,
+      "correct_letter": "C"
+    },
+    "correct_index": 2
+  },
+  {
+    "id": "optingles_u1_2_q49",
+    "type": "single_choice",
+    "question": "If I ______________ it was going to rain, I _____________ hiking.",
+    "options": [
+      "had knew  / would have gone",
+      "had known  /  wouldn't have gone",
+      "would have known  /  could have gone"
+    ],
+    "correct_answer": "had known  /  wouldn't have gone",
+    "explanation": "Tercer condicional (Third Conditional: If + Past Perfect, would/wouldn't have + participio pasado) sobre un hecho pasado no ocurrido: had known y wouldn't have gone.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 49,
+      "correct_letter": "B"
+    },
+    "correct_index": 1
+  },
+  {
+    "id": "optingles_u1_2_q50",
+    "type": "single_choice",
+    "question": "If it ____________ tomorrow, the kids ________________ outdoors.",
+    "options": [
+      "rains  /  won't play",
+      "will rain  /  /mustn't play",
+      "rain  /  aren't playing"
+    ],
+    "correct_answer": "rains  /  won't play",
+    "explanation": "Primer condicional (First Conditional: If + Present Simple, will/won't + infinitivo) referido a una condición futura probable (tomorrow): tercera persona singular rains en la cláusula condicional y won't play en la principal.",
+    "meta": {
+      "tema": "TESTS UNITS 1 AND 2",
+      "original_question_number": 50,
+      "correct_letter": "A"
+    },
+    "correct_index": 0
+  }
+
+
+  ]
+}
